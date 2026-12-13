@@ -9,7 +9,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Откройте в браузере http://127.0.0.1:5000
+Откройте в браузере https://rsd.it9tech.ru
 
 ## Что умеет веб-интерфейс
 
